@@ -7,7 +7,7 @@ pub mod connect_info;
 pub mod path;
 pub mod rejection;
 
-#[cfg(feature = "ws")]
+#[cfg(any(feature = "ws", feature = "openssl"))]
 pub mod ws;
 
 pub(crate) mod nested_path;
